@@ -1,0 +1,5 @@
+from functools import reduce
+a=[1,2,3]
+
+res=reduce(lambda x,y:x+y,a,10)
+print(res)

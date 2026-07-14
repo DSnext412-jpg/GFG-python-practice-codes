@@ -1,0 +1,87 @@
+from collections import OrderedDict
+
+od = OrderedDict()
+od['apple'] = 1
+od['banana'] = 2
+od['cherry'] = 3
+
+print(list(od.items()))
+
+
+
+from collections import OrderedDict
+print("dict")
+d = {}
+d['a'] = 1
+d['b'] = 2
+d['c'] = 3
+d['d'] = 4
+for key, val in d.items():
+    print(key, val)
+print("ordered dict")
+od = OrderedDict()
+od['d'] = 4
+od['b'] = 2
+od['a'] = 1
+od['c'] = 3
+for key, val in od.items():
+    print(key, val)
+
+
+
+
+from collections import OrderedDict
+d = {'a': 1, 'b': 2, 'c': 3}
+for k, v in d.items():
+    print(k, v)
+print("OrderedDict:")
+od = OrderedDict([('d', 4), ('b', 2), ('a', 1), ('c', 3)])
+for k, v in od.items():
+    print(k, v)
+
+
+
+from collections import OrderedDict
+od = OrderedDict([('a', 1), ('b', 2), ('c', 3), ('d', 4)])
+od['c'] = 5  
+for k, v in od.items():
+    print(k, v)
+
+
+
+
+from collections import OrderedDict
+od1 = OrderedDict([('a', 1), ('b', 2), ('c', 3)])
+od2 = OrderedDict([('c', 3), ('b', 2), ('a', 1)])
+print(od1 == od2)
+
+
+
+
+from collections import OrderedDict
+d = OrderedDict([('a', 1), ('b', 2), ('c', 3)])
+res = d.popitem(last=True)  # Remove last inserted item
+print(res)
+
+
+
+
+
+from collections import OrderedDict
+d = OrderedDict([('a', 1), ('b', 2), ('c', 3)])
+d.move_to_end('a')         # Move 'a' to end
+d.move_to_end('b', last=False)  # Move 'b' to front
+for k, v in d.items():
+    print(k, v)
+
+
+
+
+from collections import OrderedDict
+od = OrderedDict([('a', 1), ('b', 2), ('c', 3), ('d', 4)])
+od.pop('c')    # Delete 'c'
+for k, v in od.items():
+    print(k, v)
+od['c'] = 3    # Re-insert 'c' at end
+for k, v in od.items():
+    print(k, v)
